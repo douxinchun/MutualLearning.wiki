@@ -111,4 +111,8 @@ print(p[0])
 print(p[1])
 print(p[2])
 print(p[3])
+// Sunday
+// Monday
+// Tuesday
+// Wednesday
 ```
