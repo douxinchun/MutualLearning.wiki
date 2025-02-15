@@ -183,7 +183,9 @@ class HTMLElement {
 //创建并打印HTMLElement实例
 var paragraph: HTMLElement? = HTMLElement(name: "p", text: "hello, world")
 print(paragraph!.asHTML())
+// <p>hello, world</p>
 
 // HTMLElement实例将会被销毁，并能看到它的析构函数打印出的消息
 paragraph = nil
+// p 被析构
 ```
