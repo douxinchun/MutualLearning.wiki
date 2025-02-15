@@ -35,3 +35,33 @@ if spClass1 !== spClass2 {// true
     print("引用不相同的类实例 \(spClass2)")
 }
 ```
+
+```swift
+import UIKit
+
+
+class Samplepgm {
+    var counter: Int = 0{
+        willSet(newTotal){
+            print("计数器: \(newTotal)")
+        }
+        didSet{
+            if counter > oldValue {
+                print("新增数 \(counter - oldValue)")
+            }
+        }
+    }
+}
+let NewCounter = Samplepgm()
+NewCounter.counter = 100
+NewCounter.counter = 800
+NewCounter.counter = 700
+NewCounter.counter = 710
+// 计数器: 100
+// 新增数 100
+// 计数器: 800
+// 新增数 700
+// 计数器: 700
+// 计数器: 710
+// 新增数 10
+```
